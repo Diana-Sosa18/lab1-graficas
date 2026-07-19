@@ -1,0 +1,1 @@
+C:\Users\sosad\OneDrive\Escritorio\lab1-graficas\target\debug\lab1-graficas.exe: C:\Users\sosad\OneDrive\Escritorio\lab1-graficas\src\framebuffer.rs C:\Users\sosad\OneDrive\Escritorio\lab1-graficas\src\line.rs C:\Users\sosad\OneDrive\Escritorio\lab1-graficas\src\main.rs C:\Users\sosad\OneDrive\Escritorio\lab1-graficas\src\polygon.rs
