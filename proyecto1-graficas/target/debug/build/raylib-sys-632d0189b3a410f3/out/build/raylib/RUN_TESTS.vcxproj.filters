@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\build\raylib-sys-632d0189b3a410f3\out\build\CMakeFiles\ca443442cdb3fbb55714a7e1df6a8663\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1172DE9A-59C8-3104-B3E0-260349F4CEA6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

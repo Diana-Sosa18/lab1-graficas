@@ -1,0 +1,270 @@
+cargo:rerun-if-changed=build.rs
+cargo:rerun-if-changed=./binding/binding.h
+CMAKE_TOOLCHAIN_FILE_x86_64-pc-windows-msvc = None
+CMAKE_TOOLCHAIN_FILE_x86_64_pc_windows_msvc = None
+HOST_CMAKE_TOOLCHAIN_FILE = None
+CMAKE_TOOLCHAIN_FILE = None
+CMAKE_GENERATOR_x86_64-pc-windows-msvc = None
+CMAKE_GENERATOR_x86_64_pc_windows_msvc = None
+HOST_CMAKE_GENERATOR = None
+CMAKE_GENERATOR = None
+CMAKE_PREFIX_PATH_x86_64-pc-windows-msvc = None
+CMAKE_PREFIX_PATH_x86_64_pc_windows_msvc = None
+HOST_CMAKE_PREFIX_PATH = None
+CMAKE_PREFIX_PATH = None
+CMAKE_x86_64-pc-windows-msvc = None
+CMAKE_x86_64_pc_windows_msvc = None
+HOST_CMAKE = None
+CMAKE = None
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- The C compiler identification is MSVC 19.51.36248.0
+-- The CXX compiler identification is MSVC 19.51.36248.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test COMPILER_HAS_THOSE_TOGGLES
+-- Performing Test COMPILER_HAS_THOSE_TOGGLES - Failed
+-- Testing if -Werror=pointer-arith can be used -- Failed
+-- Testing if -Werror=implicit-function-declaration can be used -- Failed
+-- Testing if -fno-strict-aliasing can be used -- Failed
+-- Using raylib's GLFW
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Including Win32 support
+-- Audio Backend: miniaudio
+-- Building raylib static library
+-- Generated build type: Debug
+-- Compiling with the flags:
+--   PLATFORM=PLATFORM_DESKTOP
+--   GRAPHICS=GRAPHICS_API_OPENGL_33
+-- Configuring done (4.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/build
+Versión de MSBuild 18.7.8+1ac568fee para .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/sosad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/external/glfw/src/CMakeLists.txt
+  context.c
+  init.c
+  input.c
+  monitor.c
+  platform.c
+  vulkan.c
+  window.c
+  egl_context.c
+  osmesa_context.c
+  null_init.c
+  null_monitor.c
+  null_window.c
+  null_joystick.c
+  win32_module.c
+  win32_time.c
+  win32_thread.c
+  win32_init.c
+  win32_joystick.c
+  win32_monitor.c
+  win32_window.c
+  Generando código...
+  Compilando...
+  wgl_context.c
+  Generando código...
+  glfw.vcxproj -> C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\build\raylib-sys-632d0189b3a410f3\out\build\raylib\external\glfw\src\glfw.dir\Debug\glfw.lib
+  Building Custom Rule C:/Users/sosad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/src/CMakeLists.txt
+  raudio.c
+  rcore.c
+  rmodels.c
+  rshapes.c
+  rtext.c
+  rtextures.c
+  utils.c
+  Generando código...
+  raylib.vcxproj -> C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\build\raylib-sys-632d0189b3a410f3\out\build\raylib\Debug\raylib.lib
+  Building Custom Rule C:/Users/sosad/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/raylib-sys-5.5.1/raylib/CMakeLists.txt
+  1>
+  -- Install configuration: "Debug"
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/lib/raylib.lib
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/include/raylib.h
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/include/rlgl.h
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/include/raymath.h
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/lib/pkgconfig/raylib.pc
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/lib/cmake/raylib/raylib-config-version.cmake
+  -- Installing: C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/lib/cmake/raylib/raylib-config.cmake
+cargo:root=C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\build\raylib-sys-632d0189b3a410f3\out
+cargo:rustc-link-search=native=C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\build\raylib-sys-632d0189b3a410f3\out\lib
+cargo:rustc-link-lib=dylib=winmm
+cargo:rustc-link-lib=dylib=gdi32
+cargo:rustc-link-lib=dylib=user32
+cargo:rustc-link-lib=dylib=shell32
+cargo:rustc-link-lib=static=raylib
+cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+CC_FORCE_DISABLE = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug;C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\deps;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\sosad\Downloads\zig-x86_64-windows-0.16.0 (1)\zig-x86_64-windows-0.16.0;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\LLVM\bin;C:\Users\sosad\.cargo\bin;C:\Users\sosad\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\sosad\AppData\Local\Programs\Python\Python314\;C:\Users\sosad\AppData\Local\Programs\Python\Launcher\;C:\Users\sosad\AppData\Local\Microsoft\WindowsApps;C:\Users\sosad\AppData\Roaming\npm;C:\Users\sosad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+rgui_wrapper.cpp
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug;C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\deps;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\sosad\Downloads\zig-x86_64-windows-0.16.0 (1)\zig-x86_64-windows-0.16.0;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\LLVM\bin;C:\Users\sosad\.cargo\bin;C:\Users\sosad\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\sosad\AppData\Local\Programs\Python\Python314\;C:\Users\sosad\AppData\Local\Programs\Python\Launcher\;C:\Users\sosad\AppData\Local\Microsoft\WindowsApps;C:\Users\sosad\AppData\Roaming\npm;C:\Users\sosad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+utils_log.cpp
+cargo:rerun-if-env-changed=AR_x86_64-pc-windows-msvc
+AR_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=AR_x86_64_pc_windows_msvc
+AR_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_AR
+HOST_AR = None
+cargo:rerun-if-env-changed=AR
+AR = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug;C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\deps;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\sosad\Downloads\zig-x86_64-windows-0.16.0 (1)\zig-x86_64-windows-0.16.0;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\LLVM\bin;C:\Users\sosad\.cargo\bin;C:\Users\sosad\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\sosad\AppData\Local\Programs\Python\Python314\;C:\Users\sosad\AppData\Local\Programs\Python\Launcher\;C:\Users\sosad\AppData\Local\Microsoft\WindowsApps;C:\Users\sosad\AppData\Roaming\npm;C:\Users\sosad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug;C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\deps;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\sosad\Downloads\zig-x86_64-windows-0.16.0 (1)\zig-x86_64-windows-0.16.0;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\LLVM\bin;C:\Users\sosad\.cargo\bin;C:\Users\sosad\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\sosad\AppData\Local\Programs\Python\Python314\;C:\Users\sosad\AppData\Local\Programs\Python\Launcher\;C:\Users\sosad\AppData\Local\Microsoft\WindowsApps;C:\Users\sosad\AppData\Roaming\npm;C:\Users\sosad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+cargo:rerun-if-env-changed=ARFLAGS
+ARFLAGS = None
+cargo:rerun-if-env-changed=HOST_ARFLAGS
+HOST_ARFLAGS = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64_pc_windows_msvc
+ARFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64-pc-windows-msvc
+ARFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug;C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\deps;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\sosad\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\sosad\Downloads\zig-x86_64-windows-0.16.0 (1)\zig-x86_64-windows-0.16.0;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\CMake\bin;C:\Program Files\LLVM\bin;C:\Users\sosad\.cargo\bin;C:\Users\sosad\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\sosad\AppData\Local\Programs\Python\Python314\;C:\Users\sosad\AppData\Local\Programs\Python\Launcher\;C:\Users\sosad\AppData\Local\Microsoft\WindowsApps;C:\Users\sosad\AppData\Roaming\npm;C:\Users\sosad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\sosad\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rustc-link-lib=static=rgui
+cargo:rustc-link-search=native=C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\build\raylib-sys-632d0189b3a410f3\out

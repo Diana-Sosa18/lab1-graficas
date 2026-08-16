@@ -1,0 +1,10 @@
+^C:\USERS\SOSAD\ONEDRIVE\ESCRITORIO\PROYECTO1-GRAFICAS\TARGET\DEBUG\BUILD\RAYLIB-SYS-632D0189B3A410F3\OUT\BUILD\CMAKEFILES\CA45971FDE4AC11F8E16AD23E8DD0957\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

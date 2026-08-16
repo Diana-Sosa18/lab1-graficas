@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/build/cmake_install.cmake",
+		"C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/build/raylib/cmake_install.cmake",
+		"C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/build/raylib/external/glfw/cmake_install.cmake",
+		"C:/Users/sosad/OneDrive/Escritorio/proyecto1-graficas/target/debug/build/raylib-sys-632d0189b3a410f3/out/build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

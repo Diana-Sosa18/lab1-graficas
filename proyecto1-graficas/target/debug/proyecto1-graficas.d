@@ -1,0 +1,1 @@
+C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\target\debug\proyecto1-graficas.exe: C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\maze.txt C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\src\main.rs C:\Users\sosad\OneDrive\Escritorio\proyecto1-graficas\src\maze.rs
